@@ -1,5 +1,9 @@
 class Solution:
     def minimumBuckets(self, hamsters: str) -> int:
+        return -1 if "HHH" in hamsters or hamsters[:2] == "HH" or hamsters[-2:] == "HH" or hamsters=="H" else hamsters.count("H")- hamsters.count("H.H")
+
+
+'''        
         if "HHH" in hamsters or hamsters == "H":
             return -1
         if hamsters[:2] == "HH" or hamsters[-2:] == "HH":
@@ -18,3 +22,4 @@ class Solution:
         return l.count("B")
             
 
+'''
