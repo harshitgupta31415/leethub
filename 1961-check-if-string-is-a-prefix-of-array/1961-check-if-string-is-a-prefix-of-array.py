@@ -1,12 +1,12 @@
 class Solution:
     def isPrefixString(self, s: str, words: list[str]) -> bool:
         a = ''
+        if not s.startswith(a):
+            return False
+
     
-        for i in words:
-            
+        for i in words:   
             a += i
-            
             if a == s:
-                return True
-                     
+                return True              
         return False 
