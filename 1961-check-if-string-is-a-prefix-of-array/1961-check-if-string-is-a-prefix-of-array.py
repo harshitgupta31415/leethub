@@ -1,7 +1,7 @@
 class Solution:
     def isPrefixString(self, s: str, words: list[str]) -> bool:
         a = ''
-        if not s.startswith(a):
+        if not s.startswith(words[0]):
             return False
 
     
