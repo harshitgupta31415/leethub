@@ -297,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/harshitgupta31415/leethub/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/harshitgupta31415/leethub/tree/master/0067-add-binary) |
 | [0172-factorial-trailing-zeroes](https://github.com/harshitgupta31415/leethub/tree/master/0172-factorial-trailing-zeroes) |
+| [0319-bulb-switcher](https://github.com/harshitgupta31415/leethub/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/harshitgupta31415/leethub/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/harshitgupta31415/leethub/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshitgupta31415/leethub/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -564,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/harshitgupta31415/leethub/tree/master/0319-bulb-switcher) |
 | [1033-moving-stones-until-consecutive](https://github.com/harshitgupta31415/leethub/tree/master/1033-moving-stones-until-consecutive) |
 | [2396-strictly-palindromic-number](https://github.com/harshitgupta31415/leethub/tree/master/2396-strictly-palindromic-number) |
 | [2749-minimum-operations-to-make-the-integer-zero](https://github.com/harshitgupta31415/leethub/tree/master/2749-minimum-operations-to-make-the-integer-zero) |
