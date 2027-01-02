@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1338-reduce-array-size-to-the-half](./1338-reduce-array-size-to-the-half/) |
 | [1358-number-of-substrings-containing-all-three-characters](./1358-number-of-substrings-containing-all-three-characters/) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](./1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) |
+| [1796-second-largest-digit-in-a-string](https://github.com/harshitgupta31415/leethub/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](./2053-kth-distinct-string-in-an-array/) |
 | [2244-minimum-rounds-to-complete-all-tasks](./2244-minimum-rounds-to-complete-all-tasks/) |
 | [2284-sender-with-largest-word-count](./2284-sender-with-largest-word-count/) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1545-find-kth-bit-in-nth-binary-string](./1545-find-kth-bit-in-nth-binary-string/) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](./1689-partitioning-into-minimum-number-of-deci-binary-numbers/) |
 | [1768-merge-strings-alternately](./1768-merge-strings-alternately/) |
+| [1796-second-largest-digit-in-a-string](https://github.com/harshitgupta31415/leethub/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](./1844-replace-all-digits-with-characters/) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](./1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) |
 | [1961-check-if-string-is-a-prefix-of-array](./1961-check-if-string-is-a-prefix-of-array/) |
